@@ -1,3 +1,51 @@
 <resources>
     <string name="app_name">TSiAM45</string>
+
+    <string name="title_home">Dane osobowe</string>
+    <string name="title_add">Dodaj osobę</string>
+    <string name="title_list">Lista osób</string>
+    <string name="title_delete">Usuń osobę</string>
+    <string name="title_edit">Edytuj osobę</string>
+
+    <string name="button_list">Wyświetl listę danych</string>
+    <string name="tab_add">Dodaj</string>
+    <string name="tab_list">Lista</string>
+    <string name="tab_delete">Usuń</string>
+
+    <string name="back">Wstecz</string>
+    <string name="save">Zapisz</string>
+    <string name="cancel">Anuluj</string>
+    <string name="ok">OK</string>
+    <string name="delete">Usuń</string>
+    <string name="edit_person">Edytuj: %1$s</string>
+    <string name="delete_person">Usuń: %1$s</string>
+    <string name="pick_date">Wybierz datę</string>
+
+    <string name="first_name">Imię</string>
+    <string name="last_name">Nazwisko</string>
+    <string name="birth_date">Data urodzenia</string>
+    <string name="phone">Numer telefonu</string>
+    <string name="email">E-mail</string>
+    <string name="address">Adres</string>
+    <string name="label_value">%1$s: %2$s</string>
+
+    <string name="error_required">Pole jest wymagane</string>
+    <string name="error_name">Dozwolone są tylko litery, spacja, myślnik i apostrof</string>
+    <string name="error_birth_date">Data nie może być z przyszłości ani sprzed 1900 roku</string>
+    <string name="error_phone">Podaj od 9 do 15 cyfr, opcjonalnie z + na początku</string>
+    <string name="error_email">Podaj poprawny adres e-mail</string>
+
+    <string name="empty_list">Brak zapisanych osób</string>
+    <string name="delete_question">Usunąć osobę?</string>
+    <string name="delete_text">Dane osoby „%1$s” zostaną trwale usunięte.</string>
+    <string name="duplicate_question">Taka osoba już istnieje</string>
+    <string name="duplicate_text">Na liście jest już osoba o tym samym imieniu, nazwisku i dacie urodzenia. Zapisać mimo to?</string>
+    <string name="discard_question">Odrzucić zmiany?</string>
+    <string name="discard_text">Wprowadzone dane nie zostały zapisane.</string>
+    <string name="discard">Odrzuć</string>
+
+    <string name="message_added">Dodano osobę</string>
+    <string name="message_updated">Zapisano zmiany</string>
+    <string name="message_deleted">Usunięto osobę</string>
+    <string name="message_error">Błąd bazy danych, spróbuj ponownie</string>
 </resources>
